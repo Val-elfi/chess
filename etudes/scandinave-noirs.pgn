@@ -1,0 +1,252 @@
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "01 - Introduction : l'esprit de la Scandinave"]
+[Orientation "black"]
+[Result "*"]
+
+{ Bienvenue dans cette étude sur la Défense Scandinave avec les Noirs. Notation des commentaires : notation anglaise comme sur Lichess (K = Roi, Q = Dame, R = Tour, B = Fou, N = Cavalier). Répertoire principal : 2...Qxd5 3.Nc3 Qa5, avec ...Nf6, ...c6, ...Bf5 (ou ...Bg4), ...e6, ...Nbd7, ...Bb4 ou ...Be7 et roque. Alternatives présentées : 3...Qd6, 3...Qd8 et 2...Nf6. }
+1. e4 d5 { [%csl Ge4,Gd5][%cal Gd5e4] On attaque immédiatement le pion e4. Les Blancs ne peuvent pas le défendre confortablement : 2.Nc3 et 2.e5 sont jouables mais l'échange est la suite la plus fréquente. }
+2. exd5 Qxd5 { La Dame reprend tout de suite. Inconvénient : elle sera chassée par Nc3 (un temps perdu). Avantage : on récupère le pion sans délai, on ouvre la diagonale du Fou c8 et on obtient une structure très solide, proche de la Caro-Kann (pions c6/e6). }
+3. Nc3 { Le coup le plus naturel : développement avec gain de temps. }
+3... Qa5 { [%cal Ga5e1,Gc7c6,Gc8f5] Notre choix principal. Sur a5, la Dame cloue parfois le Cavalier c3 (après ...Bb4), surveille la 5e rangée et reste hors d'atteinte de Nb5 ou Bf4. Le plan : ...Nf6, ...c6 (case de repli c7 pour la Dame et contrôle de d5), ...Bf5 AVANT ...e6 (le Fou ne doit pas rester enfermé), puis ...e6, ...Nbd7, ...Bb4/...Be7 et le roque. Les trois règles d'or : 1) ...c6 tôt, pour répondre à Nd5 par ...Qd8 ; 2) le Fou sort avant ...e6 ; 3) attention aux sauts Ne5 et Bxf7+ (voir les chapitres de pièges). } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "02 - Vue d'ensemble : l'arbre du répertoire"]
+[Orientation "black"]
+[Result "*"]
+
+{ Ce chapitre résume toutes les décisions du répertoire. Chaque branche renvoie à un chapitre détaillé. }
+1. e4 d5 2. exd5 (2. e5 Bf5 { chapitre 22 }) (2. Nc3 d4 { chapitre 23 }) (2. d4 dxe4 { Blackmar-Diemer, chapitre 24 }) (2. Nf3?! dxe4 { chapitre 25 }) (2. d3 dxe4 { chapitre 26 }) 2... Qxd5 (2... Nf6 { Système alternatif 2...Nf6 : chapitres 27 à 30 }) 3. Nc3 (3. Nf3 Bg4 { chapitre 20 }) (3. d4 Nf6 { chapitre 21 }) 3... Qa5 (3... Qd6 { Alternative : chapitres 15 à 18 }) (3... Qd8 { Alternative : chapitre 19 }) 4. d4 (4. Nf3 Nf6 { chapitre 9 }) (4. Bc4 Nf6 { chapitre 9 }) (4. b4 Qxb4 { chapitre 10 }) 4... Nf6 5. Nf3 (5. Bd2 c6 { chapitre 7 }) (5. Bc4 c6 { chapitre 8 }) 5... c6 6. Bc4 (6. Ne5 Be6 { chapitre 5 }) (6. Be2 Bf5 { chapitre 6 }) (6. Bd3 Bg4 { chapitre 6 }) (6. h3 Bf5 { chapitre 6 }) (6. Bd2 Bf5 { chapitre 6 }) 6... Bf5 7. Bd2 (7. Ne5 e6 { chapitre 4 }) (7. O-O e6 { chapitre 4 }) (7. Qe2 e6 { transpose souvent au chapitre 3 }) 7... e6 8. Qe2 (8. Nd5 Qd8 { chapitre 3 }) (8. Ne4 Qd8 { chapitre 3 }) (8. d5 Qc5 { chapitre 3 }) (8. O-O Nbd7 { chapitre 3 }) 8... Bb4 { chapitre 3 et piège du chapitre 14. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "03 - 3...Qa5 : ligne principale 6.Bc4 Bf5 7.Bd2 e6"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 { L'ordre de coups le plus souple. } 5. Nf3 c6 { Coup clé : la Dame obtient la case c7, et le pion contrôle d5 et b5, les cases de saut du Cavalier c3. } 6. Bc4 { Le développement le plus populaire. } 6... Bf5 { Le Fou sort AVANT ...e6. } 7. Bd2 { [%cal Gc3d5,Gd2a5] Menace Nd5 : le Cavalier part et le Fou d2 attaque la Dame à la découverte. } 7... e6 { Maintenant, sur Nd5, la Dame se replie en d8 et le pion e6 contrôle d5. } 8. Qe2 { Les Blancs préparent le grand roque et parfois d5. } (8. Nd5 Qd8 9. Nxf6+ Qxf6 { Le plus simple : la Dame est active en f6. } (9... gxf6 { Également jouable : la colonne g semi-ouverte pour la Tour et un centre solide (e6/f6), mais le roque noir devient moins confortable. }) 10. Qe2 Nd7 11. O-O-O Be7 { Les Noirs ont achevé leur développement ; ils roquent selon la situation et jouent ...Qg6 ou ...h5 pour activer le jeu. }) (8. Ne4 Qd8 { Même idée : on rentre la Dame. } 9. Nxf6+ Qxf6 10. Qe2 Nd7 11. O-O-O Be7 { Structure saine, les Noirs vont bien. }) (8. d5 { Un gambit agressif. } 8... Qc5! { La Dame défend tout et attaque le Fou c4. } (8... cxd5 9. Nxd5 Qc5 10. Nxf6+ gxf6 11. Qe2 { Jouable, mais plus risqué. }) 9. dxc6 (9. Bb3? 9... cxd5 { Les Noirs gagnent un pion. }) 9... Nxc6 10. Qe2 Be7 { Développement rapide : les Noirs sont très bien. }) (8. O-O Nbd7 9. Nd5 Qd8 10. Nxf6+ Nxf6 11. Re1 Be7 { Puis ...O-O. Position solide et égale. }) 8... Bb4 { [%cal Gb4c3,Ga5c3] Le clouage typique du Cavalier c3 : la Dame et le Fou visent c3. } 9. O-O-O (9. a3 O-O 10. O-O-O Bxc3 11. Bxc3 Qc7 { Même schéma. }) 9... Nbd7 10. a3 Bxc3 11. Bxc3 Qc7 { [%csl Gc7][%cal Gc7f4,Gb7b5] La Dame est en sécurité en c7 et vise la diagonale h2-b8. Plans noirs : ...Nd5 (avant-poste), ...b5 et ...c5 contre le grand roque, ou ...O-O-O selon la position. } 12. Ne5 (12. Bd2 O-O 13. Ne5 b5! 14. Bb3 c5 { Contre-attaque immédiate contre le Roi blanc. }) 12... Nxe5 13. dxe5 Nd5 { Le Cavalier s'installe en d5, case idéale. } 14. Bd2 Bg6 { Les Noirs ont une position très solide et peuvent choisir leur roque. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "04 - 3...Qa5 : l'attaque 7.Ne5 (g4-h4) et 7.O-O"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Ne5 { [%cal Ge5f7,Gc4f7,Gg2g4] Menaces : la case f7 et l'avance g4 contre le Fou f5. } (7. O-O e6 8. Re1 Nbd7! { Simple et bon. } (8... Be7 9. Nh4 Bg6 10. Nxg6 hxg6 { Les Noirs récupèrent une colonne h semi-ouverte. }) 9. h3 (9. Bxe6? { Ce sacrifice ne marche pas. } 9... fxe6 { Les Noirs ont une pièce de plus. }) 9... h6 { Le Fou f5 dispose de la case h7. Les Noirs vont bien. }) 7... e6! { Le seul coup sérieux. Attention : 7...Nbd7?? perd sur 8.Bxf7+ (chapitre 12). } 8. g4 Bg6 9. h4 { Les Blancs menacent h5 pour enfermer le Fou g6. } 9... Nbd7 { On attaque immédiatement le Cavalier e5. } (9... Bb4 10. Bd2 Nbd7 11. Nxd7 Kxd7 { Jouable aussi : le Roi est étonnamment en sécurité en d7. }) 10. Nxd7 (10. Nxg6 hxg6! { La colonne h s'ouvre pour la Tour h8 et les pions blancs g4 et h4 deviennent des cibles. Les Noirs sont mieux. }) 10... Nxd7 11. h5 Be4 { Le Fou s'échappe par e4. } 12. f3 Bd5 { [%cal Gd5c4] On échange le Fou c4, la meilleure pièce blanche. } 13. Bxd5 cxd5 { Position égale : structure solide, la colonne c semi-ouverte pour les Noirs et une faiblesse e3 chez les Blancs. } 14. Qd3 Rc8 { Pression sur la colonne c. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "05 - 3...Qa5 : 6.Ne5"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Ne5 { Les Blancs sautent en e5 avant que le Fou f5 soit protégé. Ils menacent g4 ou Bc4. } 6... Be6! { L'antidote moderne : le Fou contrôle c4 et ne craint pas g4. Les Noirs vont jouer ...Nbd7 pour échanger le Cavalier e5. } (6... Bf5 7. g4! 7... Be6 { Seule bonne case. } (7... Be4? 8. Nc4 Qd8 9. Nxe4 Nxe4 10. Qd3 { Les Blancs gagnent du temps et la paire de Fous. }) 8. Bg2 Nbd7 9. Nxd7 Bxd7 { Égal, mais il faut connaître ces coups uniques. }) (6... Nbd7 7. Nc4 Qd8 8. a4 Nb6 9. Ne5 { Jouable mais passif. }) 7. Bd3 (7. Bc4 Bxc4 8. Nxc4 Qa6 { La Dame attaque le Cavalier c4. } 9. b3 Nbd7 10. O-O e6 { Développement harmonieux, égalité. }) (7. Be2 Nbd7 8. f4 g6 { Fianchetto : le Fou ira en g7. } 9. O-O Bg7 { Position solide. }) 7... Nbd7 8. f4 g6 { Le Fou ira en g7, la case e5 sera contestée par ...Nxe5. } 9. O-O Bg7 { Les Noirs roquent ensuite et jouent ...Nxe5 et ...Bd5 ou ...Qb6. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "06 - 3...Qa5 : systèmes calmes (6.Be2, 6.Bd3, 6.h3, 6.Bd2)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Be2 { Le développement le plus calme. } (6. Bd3 { Le Fou d3 contrôle f5. } 6... Bg4! { On va en g4 au lieu de f5. } (6... Bf5?! 7. b4! { Petite tactique : } 7... Qxb4 8. Bxf5 Qxc3+ 9. Bd2 { Les Blancs ont l'avantage du développement. }) 7. h3 Bh5 8. O-O e6 9. Bf4 Nbd7 { Puis ...Bb4 ou ...Be7 et le roque. }) (6. h3 { Les Blancs empêchent ...Bg4. } 6... Bf5 7. Bd3 Bxd3 8. Qxd3 e6 9. O-O Be7 { Puis ...Nbd7 et ...O-O. Position solide, sans aucune faiblesse. }) (6. Bd2 Bf5 7. Bc4 e6 { On transpose dans la ligne principale (chapitre 3). }) 6... Bf5 7. O-O e6 8. Bf4 Nbd7 { [%cal Ge8g8,Gf8e7] Développement standard. } 9. a3 (9. Nh4 Bb4 { Le Fou f5 peut se retirer en g6 si besoin ; le clouage en c3 gêne les Blancs. }) 9... h6 { Prépare une case de retraite h7 pour le Fou f5. } 10. h3 Be7 11. b4 Qd8 { La Dame rentre ; les Noirs roquent et jouent ...Nd5. Égalité. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "07 - 3...Qa5 : 5.Bd2 et le coup Nd5"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Bd2 { Menace déjà Nd5 avec une attaque à la découverte sur la Dame. } 5... c6! { Indispensable : désormais Nd5 est repoussé. } 6. Bc4 (6. Nd5?? { Sans Fou en c4, la case d5 n'est pas défendue. } 6... Qxd5! { La Dame quitte la diagonale en prenant le Cavalier : une pièce de plus. } (6... cxd5?? 7. Bxa5 { Attention : ici le pion reprend, mais la Dame reste sur la diagonale du Fou d2 et tombe ! })) (6. Nf3 Bf5 { Transposition probable vers les chapitres 3 ou 6. }) 6... Bf5 7. Nf3 (7. Nd5 Qd8 8. Nxf6+ exf6 9. Qe2+ Be7 { Puis ...O-O : position confortable. }) 7... e6 { On rejoint la ligne principale (chapitre 3). } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "08 - 3...Qa5 : 5.Bc4 et la sortie Nge2"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Bc4 c6 6. Nge2 { Le Cavalier va en g3 ou f4 pour chasser le Fou f5. } (6. Nf3 Bf5 { Transpose au chapitre 3. }) 6... Bf5 7. Ng3 Bg6 8. h4 h6 { Le Fou aura la case h7. } 9. h5 Bh7 10. O-O e6 { Puis ...Nbd7, ...Bd6 ou ...Be7 et le roque. Le Fou h7 reste très bien placé sur la diagonale b1-h7. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "09 - 3...Qa5 : sans d4 (4.Nf3, 4.Bc4)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Nf3 (4. Bc4 Nf6 5. d3 c6 6. Bd2 Qc7 { La Dame se met en sécurité en c7, prête pour ...Bf5 ou ...Bg4, ...e6. } 7. Nf3 Bg4 { Développement naturel ; les Noirs sont à l'aise. }) 4... Nf6 5. Bc4 c6 6. O-O (6. d3 Bg4 7. h3 Bxf3 8. Qxf3 e6 { Structure Caro-Kann idéale. }) (6. d4 Bf5 { Transpose au chapitre 3. }) 6... Bg4 7. h3 Bh5 8. d4 e6 9. g4 Bg6 10. Ne5 Nbd7 { On échange le Cavalier e5 : les avances g4/h3 ont affaibli le roque blanc. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "10 - 3...Qa5 : le gambit 4.b4"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. b4 { Un gambit surprise : les Blancs veulent gagner des temps sur la Dame. } 4... Qxb4 { On accepte. } (4... Qe5+ { Plus prudent : } 5. Be2 c6 6. Nf3 Qc7 { Les Noirs sont solides. }) 5. Rb1 Qd6 { La Dame revient en sécurité. } 6. Nf3 Nf6 7. d4 c6 { Le pion de plus compense le retard de développement. } 8. Bd3 g6 { Le Fou ira en g7, très solide. } 9. O-O Bg7 10. Re1 O-O { Les Noirs ont roqué avec un pion de plus. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "11 - Piège à éviter : la découverte Nd5"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 e6 8. Nd5 { [%cal Gd2a5] Le Cavalier quitte c3 : le Fou d2 attaque la Dame à la découverte. } 8... Qd8! { La seule retraite correcte. } (8... Qa4? 9. Bb3! { La Dame n'a plus de case. } 9... Qxb3 10. Nxf6+ gxf6 11. axb3 { Les Blancs gagnent la Dame contre un Fou. }) (8... Qb5?? 9. Nc7+! { Échec fourchette : } 9... Kd8 10. Nxb5 { Les Blancs gagnent la Dame. }) 9. Nxf6+ Qxf6 { Tout va bien : voir le chapitre 3. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "12 - Piège à éviter : 7.Ne5 Nbd7?? Bxf7+"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Ne5 { [%cal Ge5f7,Gc4f7] Deux pièces visent f7. } 7... Nbd7?? { Le coup naturel... mais une erreur. Il fallait jouer 7...e6 ! (chapitre 4) } (7... e6! { Le bon coup : la diagonale a2-g8 est fermée. }) 8. Bxf7+! (8. Nxf7 { Gagne aussi. }) 8... Kd8 9. g4! { Le Fou f5 est attaqué, le Roi noir est exposé : la position noire s'effondre. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "13 - Piège à éviter : le Fou enfermé (5...Bg4 6.h3 Bh5?!)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 Bg4 6. h3 Bh5?! { Dangereux : le Fou va se faire chasser par g4, Ne5 et h4-h5. } (6... Bxf3! { Le plus sûr. } 7. Qxf3 c6 8. Bd2 Nbd7 9. O-O-O e6 { Les Blancs ont la paire de Fous, mais la position noire est très solide. }) 7. g4 Bg6 8. Ne5 e6 (8... c6? 9. h4! { Menace h5. } 9... Be4 10. Nc4 Qd8 11. Nxe4 Nxe4 { Les Blancs ont gagné la paire de Fous et beaucoup de temps. }) 9. h4 { [%cal Gh4h5] Menace h5 qui enferme le Fou. } 9... Bb4! { La meilleure défense : contre-attaque sur c3. } 10. Bd2 (10. h5? 10... Be4 11. f3?? 11... Bxc3+! 12. bxc3 Qxc3+ 13. Qd2 Qxa1 { Les Noirs gagnent du matériel. }) 10... Nbd7 11. Nxd7 Kxd7 12. h5 Be4 { Le Fou survit, mais le Roi noir est en d7 : les Blancs sont nettement mieux. Leçon : contre h3, échangez avec ...Bxf3 ou ne jouez pas ...Bg4 trop tôt. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "14 - Piège pour les Blancs : le clouage ...Bb4 (Nd5??)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 e6 8. Qe2 Bb4 { [%cal Gb4c3,Gb4d2] Le Fou s'interpose sur la diagonale a5-d2 : l'attaque à la découverte Nd5 ne fonctionne plus ! } 9. O-O-O (9. Nd5?? 9... Bxd2+! 10. Qxd2 Qxd2+ 11. Kxd2 cxd5 { Les Noirs gagnent une pièce. }) 9... Nbd7 10. Nd5?? { Un réflexe fréquent en blitz. } 10... Bxd2+! (10... cxd5 { Gagne aussi une pièce. }) 11. Qxd2 Qxd2+ 12. Rxd2 cxd5 { Les Noirs ont une pièce de plus. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "15 - 3...Qd6 : 5...a6 contre 6.g3"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 { La variante Gubinsky-Melts, ou « Scandinave moderne ». La Dame est plus centrale, mais exposée à Nb5 et Bf4. } 4. d4 Nf6 5. Nf3 a6 { [%csl Gb5] Empêche Nb5 et prépare ...b5, ...Bg4, ...Nc6 et le grand roque. } 6. g3 { La réponse la plus exigeante : le Fou en g2 vise b7 et l'aile dame. } 6... Bg4 (6... b5 7. Bg2 Bb7 8. O-O e6 9. Ne5 { Les Blancs sont un peu mieux. }) (6... c6 7. Bf4 Qd8 8. Ne5 Be6 9. Bg2 { Solide mais passif. }) 7. Bg2 Nc6 { Plan : ...O-O-O et pression sur d4. } 8. O-O (8. Be3 O-O-O 9. h3 Bh5 10. Qe2 e6 { Jeu des deux côtés. }) 8... O-O-O 9. d5 Nxd5 10. Nxd5 Qxd5 11. Qxd5 Rxd5 { Les Blancs gardent un léger avantage : 6.g3 est la ligne la plus délicate contre 5...a6. C'est pourquoi de nombreux joueurs préfèrent 5...c6 (chapitre 17). } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "16 - 3...Qd6 : 5...a6, autres 6e coups (Be2, Bc4, Be3)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Nf3 a6 6. Be2 (6. Bc4 b5! { Gain de temps sur le Fou. } 7. Bb3 (7. Bd3 Bb7 8. Qe2 e6 9. O-O { Égal. }) 7... c5! { Pression immédiate sur d4. } 8. a4 c4 9. Ba2 Bb7 { Jeu dynamique à l'aile dame. }) (6. Be3 Nc6 7. g3 Bf5 8. Bg2 e6 { Développement harmonieux. }) (6. Ne4?? 6... Nxe4 { Le Cavalier e4 n'était pas protégé. Les Noirs gagnent une pièce. }) 6... Bf5 7. Bd3 Bxd3 8. Qxd3 Nc6 { Puis ...e6, ...Be7 et le roque. Position solide et égale. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "17 - 3...Qd6 : 5...c6 (système Tiviakov)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Nf3 c6 { Le choix du grand spécialiste Sergei Tiviakov : solide, la Dame peut se replier en c7. } 6. Ne5 (6. g3 Bg4 7. Bg2 e6 8. O-O Nbd7 { Structure Caro-Kann solide. }) (6. Bc4 Bg4! (6... Bf5?! 7. Ne5 e6 8. g4 Bg6 9. h4 { Les Blancs attaquent. }) 7. Be3 Nd5 { Le Cavalier s'installe en d5. } 8. Qe2 e6 { Égal. }) (6. Ne4?? 6... Nxe4 { Le Cavalier e4 n'était pas protégé : une pièce de plus. }) (6. h3 Bf5 7. Ne5 Nbd7 8. Nc4 Qc7 { Même plan. }) 6... Nbd7 { On conteste immédiatement e5. } 7. Nc4 Qc7 8. a4 Nb6 { Le Cavalier chasse le Cavalier c4. } 9. Ne5 Bf5 10. a5 Nbd7 { On échange le Cavalier e5. Les Blancs gardent un léger avantage d'espace, mais la position noire est saine. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "18 - 3...Qd6 : pièges (Bxf7+, Bf4??, Nb5)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Nf3 (5. Bf4?? 5... Qxf4 { Le Fou n'était pas protégé. }) (5. Nb5 Qb6! { La Dame attaque d4 et b2. } (5... Qd8 { Aussi bon. }) 6. Nf3 Bg4 { Le Cavalier b5 devra se replier. }) 5... a6 (5... Nc6?! 6. Nb5 Qd8 { Seule retraite correcte. } (6... Qe6+? 7. Ne5 { Menace Nxc7+ : les Noirs sont en grande difficulté. })) 6. Bc4 b5 7. Bxf7+?! { Le sacrifice tentant... } 7... Kxf7 { On prend. } 8. Ne5+ Kg8! { Le Roi se cache en g8. } (8... Ke6?? 9. Bf4! { Le Roi est perdu au centre. }) 9. Qf3 c6 10. Bf4 b4 11. Na4 { Les Blancs n'ont pas assez de compensation pour la pièce. Retenez : ...Kg8 ! } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "19 - 3...Qd8 : la retraite solide"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd8 { Retraite très sûre : la Dame est à l'abri, au prix d'un peu de passivité. } 4. d4 Nf6 5. Nf3 (5. Bc4 g6 6. Nf3 Bg7 7. O-O O-O { Fianchetto solide. }) 5... Bg4 6. h3 Bxf3 7. Qxf3 c6 { Structure Caro-Kann. } 8. Be3 e6 9. Bd3 Nbd7 { Puis ...Be7 ou ...Bb4, ...Qa5 et le roque. Les Blancs ont la paire de Fous, mais la position noire est sans faiblesse. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "20 - 3.Nf3 (sans Nc3)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nf3 { Les Blancs ne chassent pas la Dame tout de suite. } 3... Bg4 { Développement actif, clouage du Cavalier. } (3... Nf6 4. d4 Bg4 { Même idée. }) 4. Be2 Nc6 { Plan : ...O-O-O et pression sur d4. } 5. d4 (5. O-O O-O-O 6. h3 Bh5 7. Nc3 Qd7 { Jeu dynamique, roques opposés. }) (5. h3 Bxf3 6. Bxf3 Qe6+! 7. Qe2 Nd4 { La Dame noire gagne un temps. }) 5... O-O-O 6. c4 (6. Nc3 Qa5 7. Be3 Nf6 { Développement rapide. }) 6... Qf5 7. Be3 Bxf3 8. Bxf3 Nxd4! { La tactique : le pion d4 tombe. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "21 - 3.d4"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. d4 Nf6 (3... e5!? { Une idée intéressante. } 4. dxe5 (4. Nf3 Nc6 5. Nc3 Bb4 6. Bd2 Bxc3 { Égal. }) 4... Qxd1+ 5. Kxd1 Nc6 { Les Noirs récupèrent e5 et le Roi blanc a perdu le roque. }) 4. Nf3 (4. c4 Qd8 { Simple. } 5. Nf3 c5 { Pression immédiate sur d4. }) 4... Bg4 5. Be2 Nc6 6. h3 Bxf3 7. Bxf3 Qd7 { Pression sur d4 : ...O-O-O, ...e5. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "22 - 2.e5 (avance)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. e5 { Une Française d'avance, mais où le Fou c8 sort librement. } 2... Bf5! { Le Fou sort avant ...e6. } (2... c5 { Aussi très bon. } 3. c3 Nc6 4. d4 Bf5 5. Nf3 e6 { Même structure. }) 3. d4 e6 4. c3 c5 { Attaque la chaîne de pions à sa base. } 5. Nf3 Nc6 6. Be2 cxd4 7. cxd4 Nge7 { Le Cavalier va en f5 ou c6 : les Noirs ont une Française idéale avec le bon Fou dehors. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "23 - 2.Nc3"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. Nc3 d4! { On gagne de l'espace avec gain de temps. } (2... dxe4 3. Nxe4 Nf6 4. Nxf6+ exf6 { Structure saine et développement rapide. }) 3. Nce2 e5 { Structure avec beaucoup d'espace. } 4. Ng3 Be6 { Le Fou contrôle c4 et a2. } 5. Nf3 f6 { Solide : e5 est bien défendu. } 6. Bb5+ c6 7. Be2 g6 { Les Noirs empêchent Nf5 et ont un avantage d'espace. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "24 - 2.d4 dxe4 : gambit Blackmar-Diemer"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. d4 dxe4 3. Nc3 (3. f3 e5! { Le contre-gambit idéal. } 4. dxe5 Qxd1+ 5. Kxd1 Nc6 { Les Noirs sont mieux : le Roi blanc a perdu le roque. }) 3... Nf6 4. f3 (4. Bg5 Bf5 5. Bxf6 gxf6 { Les Noirs gardent le pion e4. }) 4... exf3 { On accepte le gambit. } 5. Nxf3 (5. Qxf3 Qxd4! 6. Be3 Qg4 7. Qf2 e5 { Les Noirs ont deux pions de plus. }) 5... Bf5 { Variante Gunderam : simple et solide. } (5... c6 { Variante Ziegler : très solide. }) (5... g6 { Variante Bogoljubov. }) (5... Bg4 { Variante Teichmann. }) (5... e6 { Variante Euwe. }) 6. Bd3 Bxd3 7. Qxd3 c6 8. Bf4 e6 9. O-O-O Nbd7 { Les Noirs ont un pion de plus et une position très solide. Plans : ...Be7, ...O-O, ...Nd5. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "25 - 2.Nf3 dxe4 3.Ng5 (Tennison) et son piège"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. Nf3?! 2... dxe4 3. Ng5 Nf6 (3... e5! { Le plus fort. } 4. d4 exd3 { Prise en passant. } 5. Bxd3 Nc6 { Les Noirs ont un pion de plus. }) 4. d3 exd3 5. Bxd3 h6?? { Le coup naturel pour chasser le Cavalier... } (5... Nc6! 6. O-O h6 7. Nf3 e5 { Les Noirs ont un pion de plus. }) 6. Nxf7! 6... Kxf7 7. Bg6+!! { Le Fou dévie le Roi de la protection de la Dame. } 7... Kxg6 8. Qxd8 { Les Blancs ont gagné la Dame. À ne jamais oublier ! } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "26 - 2.d3 (refus discret)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. d3 dxe4 3. dxe4 Qxd1+ 4. Kxd1 { Le Roi blanc a perdu le roque. } 4... Nc6 { Plan : ...e5, ...Bc5 ou ...Be6, ...O-O-O avec échec à la découverte potentiel sur la colonne d. Finale confortable pour les Noirs. } (4... e5 { Aussi très bon. }) *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "27 - 2...Nf6 : 3.d4 Nxd5 (Marshall)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Nf6 { La Scandinave « moderne » : on reprend le pion avec le Cavalier. } 3. d4 Nxd5 4. c4 { Le plus ambitieux : les Blancs prennent le centre. } (4. Nf3 Bf5 { ou ...g6 } 5. Bd3 Bxd3 6. Qxd3 e6 7. O-O Be7 { Solide. }) 4... Nb6 5. Nf3 g6 { Pression de fianchetto sur d4. } (5... Bg4 6. c5 N6d7 7. Be2 Nc6 { Plus risqué. }) 6. Nc3 Bg7 7. h3 O-O 8. Be2 Nc6 { [%cal Gg7d4,Gc6d4,Gc8e6] Toutes les pièces visent d4 ; plans : ...e5 ou ...Bf5, ...Rd8. Les Blancs ont plus d'espace et un petit avantage : c'est pourquoi 2...Qxd5 reste notre choix principal. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "28 - 2...Nf6 : 3.d4 Bg4 (Portugaise)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Nf6 3. d4 Bg4 { La Portugaise : un gambit très actif. Objectivement un peu risqué, mais redoutable en partie rapide. } 4. f3 (4. Be2 Bxe2 5. Qxe2 Qxd5 6. Nf3 e6 { Les Noirs récupèrent le pion. }) (4. Nf3 Qxd5 5. Be2 Nc6 { Pression sur d4. }) (4. Bb5+ Nbd7 5. Nf3 Nxd5 { Égal. }) 4... Bf5 5. Bb5+ (5. c4 e6! { Le gambit. } 6. Nc3 exd5 7. g4 Be6 { Jeu tranchant. }) (5. g4 Bg6 6. c4 e6 { Les Noirs ont de la compensation, mais les Blancs sont un peu mieux. }) 5... Nbd7 6. c4 e6! { On ouvre le jeu. } 7. dxe6 Bxe6 8. d5 Bf5 { Compensation : avance de développement, cases blanches faibles chez les Blancs (e3, d3). } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "29 - 2...Nf6 : 3.c4 (Islandaise et 3...c6)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Nf6 3. c4 { Les Blancs gardent le pion. } 3... e6 { Le gambit islandais ! } (3... c6 4. d4 (4. dxc6 Nxc6 5. Nc3 e5 { Gambit avec une excellente compensation. }) 4... cxd5 { On transpose dans l'attaque Panov de la Caro-Kann. }) 4. dxe6 Bxe6 { Un pion de moins, mais une avance de développement énorme. } 5. Nf3 (5. d4 Bb4+ 6. Bd2 (6. Nd2? 6... Qe7! { Menace ...Bxc4. }) 6... Bxd2+ 7. Qxd2 Qe7 { Pression sur c4 et colonne e. }) 5... Nc6 6. Be2 Bc5 7. O-O O-O { Toutes les pièces noires sont actives, d3 est une faiblesse chez les Blancs. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "30 - 2...Nf6 : 3.Bb5+, 3.Nf3, 3.Nc3"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Nf6 3. Bb5+ (3. Nf3 Nxd5 4. d4 Bf5 5. Bd3 Bxd3 6. Qxd3 e6 { Solide. }) (3. Nc3 Nxd5 4. Bc4 e6 5. Nf3 Be7 6. O-O O-O { Position confortable. }) 3... Bd7 4. Bc4 Bg4 { Gêne le développement : provoque f3. } 5. f3 Bf5 6. Nc3 c6 7. dxc6 Nxc6 { Les Noirs ont beaucoup d'activité en échange du pion. } *
+
+[Event "Scandinave (Noirs)"]
+[Site "https://lichess.org"]
+[ChapterName "31 - Résumé : plans du milieu de jeu (3...Qa5)"]
+[Orientation "black"]
+[Result "*"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Bd2 e6 8. Qe2 Bb4 9. O-O-O Nbd7 10. a3 Bxc3 11. Bxc3 Qc7 { [%csl Gd5,Ge6,Gc6][%cal Gd7b6,Gf6d5,Gb7b5,Gc6c5] Retenez ces plans : 1) Le Cavalier en d5 (case parfaite, jamais chassable par un pion). 2) Contre le grand roque : ...b5, ...a5 et ...c5. 3) ...Nb6 pour chasser le Fou c4. 4) Le Fou f5 reste actif ; s'il est attaqué par Nh4 ou g4, il se replie en g6. 5) Ne vous précipitez pas : la structure c6/e6 est sans faiblesse, les finales sont souvent favorables aux Noirs. } 12. Ne5 Nxe5 13. dxe5 Nd5 14. Bd2 Bg6 { Le Cavalier d5 domine. } *
