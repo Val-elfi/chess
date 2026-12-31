@@ -15,6 +15,8 @@ ETUDES = Path(__file__).resolve().parent.parent / "etudes"
 ATTENDU = {
     "scandinave-noirs.pgn": (31, "black"),
     "londonienne-blancs.pgn": (23, "white"),
+    "gambit-dame-blancs.pgn": (21, "white"),
+    "anti-fianchetto-blancs.pgn": (16, "white"),
 }
 
 LIMITE_LICHESS = 64  # nombre maximal de chapitres dans une étude Lichess
@@ -94,3 +96,8 @@ def test_accolades_equilibrees(etude):
     nom, _ = etude
     texte = (ETUDES / nom).read_text(encoding="utf-8")
     assert texte.count("{") == texte.count("}")
+
+
+def test_toutes_les_etudes_sont_testees():
+    presents = {p.name for p in ETUDES.glob("*.pgn")}
+    assert presents == set(ATTENDU), "ajoutez chaque nouvelle étude au dictionnaire ATTENDU"

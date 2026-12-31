@@ -1,0 +1,129 @@
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "01 - Introduction : comment attaquer un fianchetto"]
+[Orientation "white"]
+[Result "*"]
+
+{ Bienvenue dans cette étude contre les fianchettos (...g6 et ...Bg7) avec les Blancs : Est-Indienne, Grünfeld, Pirc, Moderne et Hollandaise Leningrad. Notation des commentaires : notation anglaise comme sur Lichess (K = Roi, Q = Dame, R = Tour, B = Fou, N = Cavalier). Elle complète l'étude « Gambit Dame » : après 1.d4 Nf6 2.Nf3 g6, on joue 3.Nc3 et on choisit l'Attaque Barry (Bf4 contre ...d5) ou l'Attaque des 150 (e4 et Be3 contre ...d6). }
+1. d4 Nf6 2. Nf3 g6 3. Nc3 { [%cal Gc3e4,Gc3d5] Le Cavalier contrôle e4 et d5 et prépare e4 ou Bf4. } 3... d6 4. e4 Bg7 5. Be3 { [%cal Ge3h6,Gd1d2,Gh2h4,Gh4h5] Le schéma de l'Attaque des 150 : Qd2, Bh6 pour échanger le Fou g7 (le gardien du roque noir), puis h4-h5 pour ouvrir la colonne h. Sans son Fou g7, le roque noir a des cases noires très faibles (f6, g7, h6). } 5... O-O 6. Qd2 { La batterie Dame + Fou vise h6. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "02 - Vue d'ensemble : l'arbre du répertoire"]
+[Orientation "white"]
+[Result "*"]
+
+{ Ce chapitre résume toutes les décisions du répertoire. Chaque branche renvoie à un chapitre détaillé. }
+1. d4 Nf6 (1... g6 2. e4 Bg7 3. Nc3 d6 { Moderne : chapitre 11 }) (1... d6 2. e4 Nf6 3. Nc3 g6 { Pirc : chapitre 10 }) (1... f5 { Hollandaise : chapitre 13 }) 2. Nf3 g6 3. Nc3 d5 (3... d6 4. e4 Bg7 5. Be3 { Attaque des 150 : chapitres 8 et 9 }) (3... Bg7 4. e4 O-O (4... d6 5. Be3 { chapitre 8 }) 5. e5 { chapitres 12 et 14 }) 4. Bf4 { Attaque Barry : chapitres 3 à 7 } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "03 - Attaque Barry : 6...c5 7.Ne5"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 { L'Attaque Barry : un schéma Londonien avec Nc3, très efficace contre le fianchetto. } 4... Bg7 5. e3 O-O 6. Be2 { Les Blancs gardent le choix entre le petit roque et un plan agressif avec Qd2, h4 et le grand roque. } 6... c5 { La réponse la plus active. } 7. Ne5 { [%csl Ge5] Le Cavalier s'installe au centre. } (7. dxc5 Qa5 8. Nd2 Qxc5 9. Nb3 { Jouable aussi. }) 7... cxd4 8. exd4 Nc6 9. O-O Nd7 10. Nxd5 { ! Une petite tactique : le pion d5 tombe. } 10... Ndxe5 11. dxe5 Be6 { Les Noirs ont des compensations pour le pion, mais les Blancs sont confortables. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "04 - Attaque Barry : 6...c6 et l'attaque h4-h5"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 O-O 6. Be2 c6 7. Ne5 Nbd7 (7... Nfd7 8. Nd3 { Le Cavalier évite l'échange et garde le contrôle de e5. }) 8. Qd2 { [%cal Gd2h6,Ge1c1,Gh2h4] Le plan d'attaque : Bh6, O-O-O et h4-h5. } 8... Nxe5 9. Bxe5 b5 10. f3 { ! Prépare g4 et h4 : les pions foncent vers le roque noir. } 10... Nh5 11. Bxg7 Nxg7 12. h4 { [%cal Gh4h5,Ge1c1] Le Fou g7 a disparu : h5, O-O-O et la colonne h. La position est équilibrée, mais le plan d'attaque des Blancs est simple et clair. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "05 - Attaque Barry : 6...b6?! et l'attaque h4"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 O-O 6. Be2 b6?! { Trop lent contre le schéma Barry. } 7. Ne5! Bb7 8. h4! { [%cal Gh4h5,Gh5g6] L'avance h4-h5 contre le fianchetto. } 8... Nbd7 9. h5 Nxe5 10. Bxe5 Ne4 11. hxg6 { La colonne h est ouverte : Tour h1 et Dame visent h7. Les Blancs sont nettement mieux. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "06 - Attaque Barry : ...Nh5 (le Fou chassé)"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 Nh5 { Les Noirs chassent le Fou f4 pour gagner la paire de Fous. } 6. Bg5 { Le Fou reste actif. } 6... h6 7. Bh4 g5 8. Ne5! { [%cal Gd1h5] La diagonale d1-h5 est ouverte. } 8... Bxe5 9. Qxh5 Bf6 10. Bg3 { Le roque noir est très affaibli (h6, g5) : les Blancs sont mieux. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "07 - Attaque Barry : 4...c5, 4...c6 et autres"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 Nf6 2. Nf3 g6 3. Nc3 d5 4. Bf4 c5 { Une contre-attaque immédiate. } (4... c6 5. h3 { Une case de retraite h2 pour le Fou. } 5... Bg7 6. e3 O-O 7. Be2 { Schéma solide. }) 5. dxc5 { ! } 5... e6 6. e4 { ! On ouvre le jeu tant que le Roi noir est au centre. } 6... Bxc5 7. Bb5+ Nc6 { Les Blancs sont mieux : le pion d5 est attaqué et le Roi noir n'a pas roqué. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "08 - Attaque des 150 contre la Pirc (via 1.d4 Nf6 2.Nf3)"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 Nf6 2. Nf3 g6 3. Nc3 d6 4. e4 Bg7 5. Be3 O-O 6. Qd2 c6 (6... c5 7. dxc5 dxc5 8. Qxd8 Rxd8 9. Bxc5 { Les Blancs gagnent un pion, même si les Noirs ont un peu de compensation. }) (6... Ng4 7. Bg5 h6 8. Bh4 c6 9. h3 Nf6 10. O-O-O { Le grand roque, puis g4-g5 et h4. }) 7. Bh6 { [%cal Gh6g7] L'échange du Fou g7, gardien du roque. } 7... b5 8. Bd3 Bg4 9. h4 { [%cal Gh4h5] On ouvre la colonne h. } 9... Bxf3 10. gxf3 Nh5 11. Bxg7 Kxg7 { Le Roi noir a perdu son Fou protecteur : O-O-O puis Rdg1 ou f4 et la colonne g. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "09 - Attaque des 150 : ...c6 et ...b5 sans roquer"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 Nf6 2. Nf3 g6 3. Nc3 d6 4. e4 Bg7 5. Be3 c6 { Les Noirs retardent le roque et préparent ...b5. } 6. Qd2 b5 7. Bd3 O-O (7... Nbd7 8. Bh6 Bxh6 9. Qxh6 e5 10. a4 { Les Blancs ouvrent l'aile dame : le Roi noir n'a plus de bon refuge. }) 8. a4 { [%cal Ga4b5] On attaque la chaîne de pions noire avant qu'elle n'avance. } 8... b4 9. Ne2 c5 10. dxc5 dxc5?! (10... Nc6 11. cxd6 Qxd6 12. h3 { Les Blancs sont un peu mieux. }) 11. e5 { Le Cavalier f6 est chassé ; Bxc5 et Bh6 suivront. Les Blancs sont nettement mieux. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "10 - Pirc (1...d6) : Be3, Qd2 et Bh6"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 d6 2. e4 Nf6 3. Nc3 g6 (3... e5 4. dxe5 dxe5 5. Qxd8+ Kxd8 { Le Roi noir a perdu le droit au roque. } 6. Nf3 Bd6 7. Be3 { Finale agréable pour les Blancs. }) 4. Be3 Bg7 (4... c6 5. Qd2 b5 6. f3 Nbd7 7. Nh3 { Le Cavalier ira en f2 ; plan O-O-O et h4. }) 5. Qd2 O-O 6. Bh6 (6. f3 e5 7. Nge2 { La version Sämisch : solide et agressive. }) 6... Bxh6 7. Qxh6 c5 8. d5 { Le centre est fermé ; plans : Nf3, Be2, O-O-O ou O-O, puis h4-h5. } 8... e6 9. dxe6 fxe6 { Les Blancs sont nettement mieux : le Roi noir a perdu son Fou et e6 est faible. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "11 - Moderne (1...g6) : f3, Qd2 et h4"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 g6 2. e4 Bg7 3. Nc3 d6 (3... c5 4. Be3 { ! } 4... cxd4 5. Bxd4 Bxd4 6. Qxd4 Nf6 { Les Noirs ont échangé leur Fou g7 : les cases noires sont faibles. Les Blancs sont nettement mieux. }) 4. Be3 a6 (4... c6 5. Qd2 b5 6. f3 Nd7 7. h4 { Même plan. }) 5. Qd2 b5 6. f3 { Le pion f3 soutient e4 et prépare g4. } 6... Nd7 7. h4 { [%cal Gh4h5] Le pion h fonce. } 7... h5 8. O-O-O Nb6 9. Bd3 { Les Blancs ont plus d'espace et un plan clair : Nh3-g5, Bh6, g4. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "12 - Le schéma h4-h5 : 4...O-O 5.e5"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 Nf6 2. Nf3 g6 3. Nc3 Bg7 4. e4 O-O 5. e5 { Le Cavalier f6 est chassé. } 5... Ne8 6. h4 { ! [%cal Gh4h5] L'attaque immédiate. } 6... d6 7. h5 dxe5 8. hxg6 hxg6 { La colonne h est ouverte. } 9. Bh6 { [%cal Gh6g7,Gh1h8] On échange le défenseur du roque. } 9... Bxh6 10. Rxh6 { La Tour h6 et la Dame (Qd2 ou Qd3) visent h7 et h8. Les Blancs ont une attaque très dangereuse. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "13 - Hollandaise (1...f5) : 2.Nc3 et 3.Bg5"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 f5 2. Nc3 { Prépare e4 pour attaquer le pion f5. } 2... Nf6 (2... d5 3. Bf4 { Schéma Londonien contre le Stonewall. } 3... e6 4. e3 Nf6 5. Nf3 { Les Blancs contrôlent e5. }) 3. Bg5 { On attaque le Cavalier qui défend e4. } 3... g6 { Le fianchetto Leningrad. } (3... e6 4. e4 { ! Le centre s'ouvre. } 4... fxe4 5. Nxe4 Be7 6. Bxf6 Bxf6 { Les Blancs sont mieux. }) 4. Bxf6 exf6 5. e3 d5 6. h4 { ! Contre le fianchetto, l'avance h4-h5 encore. Les Noirs ont des pions doublés et le Fou g7 est bloqué par f6. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "14 - Piège : 5.e5 Nh5?? 6.g4"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 Nf6 2. Nf3 g6 3. Nc3 Bg7 4. e4 O-O 5. e5 Nh5?? { La case h5 semble sûre... } (5... Ne8 { Le seul bon coup : voir le chapitre 12. }) 6. g4! { Le Cavalier h5 n'a plus de case : il est perdu. } 6... Nf6 7. exf6 exf6 { Les Blancs ont gagné une pièce. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "15 - Piège : Bh6 Bxh6 Qxh6 et ...b5?"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 d6 2. e4 Nf6 3. Nc3 g6 4. Be3 Bg7 5. Qd2 O-O 6. Bh6 Bxh6 7. Qxh6 b5? { Les Noirs veulent contre-attaquer à l'aile dame. } (7... c5 { Mieux : voir le chapitre 10. }) 8. e5! { Le Cavalier f6, seul défenseur de h7, est chassé. } (8. Bxb5 { Gagne aussi simplement un pion. }) 8... b4? 9. exf6 { ! Le Cavalier est pris : la Dame h6 menace Qg7#. } 9... exf6 10. Nd5 { Les Blancs ont une pièce de plus. } *
+
+[Event "Anti-fianchetto (Blancs)"]
+[Site "https://lichess.org"]
+[ChapterName "16 - Résumé : les plans contre le fianchetto"]
+[Orientation "white"]
+[Result "*"]
+
+1. d4 Nf6 2. Nf3 g6 3. Nc3 d6 4. e4 Bg7 5. Be3 O-O 6. Qd2 c6 7. Bh6 { [%csl Gg7,Gh6,Gf6][%cal Gh6g7,Gh2h4,Gh4h5,Ge1c1] Retenez ces plans : 1) Qd2 + Bh6 pour échanger le Fou g7, gardien du roque. 2) h4-h5 pour ouvrir la colonne h, souvent avec le grand roque. 3) Contre ...d5 : l'Attaque Barry (Bf4, e3, Ne5) puis h4 ou Qd2. 4) Chassez le Cavalier f6 avec e5 : sans lui, h7 devient indéfendable. 5) Attention aux ripostes ...c5 et ...b5 : roquez à temps ou fermez le jeu avec d5. } *
